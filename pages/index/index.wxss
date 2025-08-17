@@ -1,0 +1,21 @@
+/**index.wxss**/
+
+Page {
+  /*text-align: center;*/
+}
+
+image {
+  width: 100%;
+}
+
+.comment {
+  text-align: center;
+  font-size: 14px;
+  color: #999;
+}
+
+.body {
+  padding: 30px;
+  line-height: 2;
+  font-weight: bold;
+}
