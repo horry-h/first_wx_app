@@ -1,21 +1,57 @@
 /**index.wxss**/
 
-Page {
-  /*text-align: center;*/
+.page {
+  padding: 24rpx;
+}
+
+.title {
+  font-size: 36rpx;
+  font-weight: 600;
+  margin-bottom: 24rpx;
+}
+
+.controls {
+  display: flex;
+  flex-direction: column;
+  gap: 16rpx;
+}
+
+.input {
+  border: 2rpx solid #e5e6eb;
+  border-radius: 12rpx;
+  padding: 20rpx 24rpx;
+  font-size: 28rpx;
+  background: #fff;
+}
+
+.input-ph {
+  color: #b8bbbf;
+}
+
+.btn {
+  background: #1677ff;
+  color: #fff;
+  border-radius: 12rpx;
+}
+
+.preview {
+  margin-top: 32rpx;
 }
 
 image {
   width: 100%;
+  border-radius: 12rpx;
 }
 
-.comment {
+.hint {
   text-align: center;
-  font-size: 14px;
-  color: #999;
+  color: #86909c;
+  font-size: 24rpx;
+  margin-top: 12rpx;
 }
 
-.body {
-  padding: 30px;
-  line-height: 2;
-  font-weight: bold;
+.error {
+  margin-top: 16rpx;
+  color: #e54d42;
+  font-size: 26rpx;
 }
