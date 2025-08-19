@@ -1,28 +1,14 @@
 <view class="page">
-  <view class="title">AI 图片生成</view>
+  <view class="title">生成你的专属物件</view>
 
   <view class="controls">
-    <input
-      class="input"
-      placeholder="请输入你想要生成的图片描述"
-      placeholder-class="input-ph"
-      value="{{prompt}}"
-      bindinput="onPromptInput"
-      confirm-type="done"
-    />
-    <button
-      class="btn"
-      type="primary"
-      loading="{{loading}}"
-      disabled="{{loading || !prompt}}"
-      bindtap="onGenerate"
-    >{{loading ? '生成中…' : '生成图片'}}</button>
+    <button class="btn" type="primary" bindtap="onChooseImage">上传照片</button>
+    <button wx:if="{{!localImage}}" class="btn-outline" bindtap="goToAIGen">ai生成专属图片</button>
   </view>
 
-  <view wx:if="{{errorMsg}}" class="error">{{errorMsg}}</view>
-
-  <view class="preview" wx:if="{{imageUrl}}">
-    <image mode="widthFix" src="{{imageUrl}}"></image>
-    <view class="hint">长按图片可保存到相册</view>
+  <view class="preview" wx:if="{{localImage}}">
+    <image mode="widthFix" src="{{localImage}}"></image>
+    <view class="hint">已选择的本地照片</view>
+    <button class="btn-outline preview-action" bindtap="goToAIGen">不满意？ai来生成</button>
   </view>
 </view>

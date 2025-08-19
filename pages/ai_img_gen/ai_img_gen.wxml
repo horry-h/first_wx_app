@@ -1,0 +1,29 @@
+<view class="page">
+  <view class="title">AI 图片生成</view>
+
+  <view class="controls">
+    <input
+      class="input"
+      placeholder="请输入你想要生成的图片描述"
+      placeholder-class="input-ph"
+      value="{{prompt}}"
+      bindinput="onPromptInput"
+      confirm-type="done"
+    />
+    <button
+      class="btn"
+      type="primary"
+      loading="{{loading}}"
+      disabled="{{loading || !prompt}}"
+      bindtap="onGenerate"
+    >{{loading ? '生成中…' : '生成'}}</button>
+  </view>
+
+  <view wx:if="{{errorMsg}}" class="error">{{errorMsg}}</view>
+
+  <view class="preview" wx:if="{{imageUrl}}">
+    <image mode="widthFix" src="{{imageUrl}}"></image>
+    <view class="hint">长按图片可保存到相册</view>
+  </view>
+</view>
+
